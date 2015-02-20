@@ -1,0 +1,3 @@
+All commits to `master` must be made by an authorized reviewer. At the time of this writing, that's just Taymon Beal and Dolan Murvihill. You can become an authorized reviewer by demonstrating that you know bad code when you see it. Basically, if we don't have to send your code back ten times for every contribution, we'll add you to the list.
+
+We're not going to spend a lot of time up-front to make a monolithic guide to what's acceptable and what's not. We'll know it when we see it. HOWEVER, we will be adding things to this guide as they come up. Hopefully it will grow organically into something useful.
